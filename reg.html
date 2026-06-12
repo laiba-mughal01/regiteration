@@ -1,0 +1,62 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Registration Form</title>
+     <script src="https://code.jquery.com/jquery-3.7.1.min.js"></script>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <form>
+        <h2 >Registration Form</h2>
+        <!-- Full Name -->
+        <label for="fullname">Full Name:</label><br>
+        <input type="text" id="fullname" name="fullname">
+        <span class="error"></span><br>
+
+        <!-- Email -->
+        <label for="email">Email:</label><br>
+        <input type="email" id="email" name="email">
+        <span class="error"></span><br>
+
+        <!-- Password -->
+        <label for="password">Password:</label><br>
+        <input type="password" id="password" name="password">
+        <span class="error"></span><br>
+
+        <!--Gender -->
+        <label>Gender:</label><br>
+        <input type="radio" id="male" name="gender" value="male">
+        <label for="male">Male</label><br>
+        <input type="radio" id="female" name="gender" value="female">
+        <label for="female">Female</label><br>
+        <span id="genderError" class="error"></span><br>
+
+        <label for="age">Age:</label><br>
+        <input type="number" id="age" name="age">
+        <span class="error"></span><br>
+
+        <!-- Course Selection -->
+        <label for="course">Select Course:</label><br>
+        <select id="course" name="course">
+            <option value="">--Choose a course--</option>
+            <option value="it">Information Technology</option>
+            <option value="cs">Computer Science</option>
+            <option value="se">Software Engineering</option>
+            <option value="other">Other</option>
+        </select>
+        <span class="error"></span><br>
+
+        <!-- Terms & Conditions -->
+        <input type="checkbox" id="terms" name="terms">
+        <label for="terms">I agree to the terms and conditions</label>
+        <span id="termsError" class="error"></span><br>
+
+        <!-- Submit button -->
+       <button type="submit">Register</button>
+    </form>
+
+    <script src="script.js"></script>
+</body>
+</html>
